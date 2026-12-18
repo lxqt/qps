@@ -895,7 +895,7 @@
     <message>
         <location filename="../proc.cpp" line="2708"/>
         <source>CPU the process is executing on (SMP system)</source>
-        <translation>CPU en què s&apos;està executant el procés (sistema SMP)</translation>
+        <translation>CPU en què s&apos;executa el procés (sistema SMP)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2710"/>
@@ -1332,7 +1332,7 @@
     <message>
         <location filename="../qps.cpp" line="1289"/>
         <source>Do you really want to terminate the selected process(es)?</source>
-        <translation>Realment voleu finalitzar els processos seleccionats?</translation>
+        <translation>Realment voleu acabar els processos seleccionats?</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1291"/>
