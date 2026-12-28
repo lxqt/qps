@@ -57,7 +57,7 @@ qt6_translation_loader(
 )
 
 lxqt_translate_desktop(DESKTOP_FILES
-    SOURCES "${CMAKE_SOURCE_DIR}/qps.desktop.in"
+    SOURCES "${PROJECT_SOURCE_DIR}/qps.desktop.in"
     USE_YAML
 )
 #-----------------------------------------------------------------------------
