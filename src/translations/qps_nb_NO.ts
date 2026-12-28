@@ -725,7 +725,7 @@
     <message>
         <location filename="../proc.cpp" line="2674"/>
         <source>memory usage (RSS-SHARE)</source>
-        <translation>minnebruk (RSS-SHARE)</translation>
+        <translation>Minnebruk (RSS-SHARE)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2676"/>
