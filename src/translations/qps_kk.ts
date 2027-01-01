@@ -39,7 +39,7 @@
     <message>
         <location filename="../prefs.cpp" line="59"/>
         <source>Exit on closing</source>
-        <translation>Жабу кезінде шығу</translation>
+        <translation>Терезе жабылғанда бағдарламадан шығу</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="60"/>
@@ -49,22 +49,22 @@
     <message>
         <location filename="../prefs.cpp" line="68"/>
         <source>Host Name Lookup</source>
-        <translation>Хост атын іздеу</translation>
+        <translation>Хост атауын іздеу</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="69"/>
         <source>Service Name Lookup</source>
-        <translation>Қызмет атын іздеу</translation>
+        <translation>Қызмет атауын іздеу</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="75"/>
         <source>Disclosure Triangles</source>
-        <translation>Ашу үшбұрыштары</translation>
+        <translation>Тармақтарды ашу үшбұрыштары</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="76"/>
         <source>Branch Lines</source>
-        <translation>Бұтақ сызықтары</translation>
+        <translation>Тармақ сызықтары</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="82"/>
@@ -74,17 +74,17 @@
     <message>
         <location filename="../prefs.cpp" line="83"/>
         <source>Selection: Copy PIDs to Clipboard</source>
-        <translation>Таңдау: PID-терді алмасу буферіне көшіру</translation>
+        <translation>Таңдалған процестердің PID мәндерін алмасу буферіне көшіру</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="85"/>
         <source>Normalize NICE</source>
-        <translation>NICE мәнін нормалау</translation>
+        <translation>NICE мәнін қалыптау</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="86"/>
         <source>Use pmap for Map Names</source>
-        <translation>Карта аттары үшін pmap қолдану</translation>
+        <translation>Жад картасының атауларын анықтау үшін pmap қолдану</translation>
     </message>
 </context>
 <context>
@@ -100,7 +100,7 @@
     <message>
         <location filename="../misc.cpp" line="634"/>
         <source>Linear</source>
-        <translation>Сызықтық</translation>
+        <translation>Тізім</translation>
     </message>
     <message>
         <location filename="../misc.cpp" line="637"/>
@@ -120,12 +120,12 @@
     <message>
         <location filename="../misc.cpp" line="654"/>
         <source>Your Processes</source>
-        <translation>Сіздің процестеріңіз</translation>
+        <translation>Өз процестеріңіз</translation>
     </message>
     <message>
         <location filename="../misc.cpp" line="655"/>
         <source>Non-Root Processes</source>
-        <translation>Root емес процестер</translation>
+        <translation>Root иелігіндегі процестерден басқасы</translation>
     </message>
     <message>
         <location filename="../misc.cpp" line="656"/>
@@ -135,7 +135,7 @@
     <message>
         <location filename="../misc.cpp" line="672"/>
         <source>Pause (Ctrl+Space)</source>
-        <translation>Аялдату (Ctrl+Space)</translation>
+        <translation>Кідірту (Ctrl+Space)</translation>
     </message>
 </context>
 <context>
@@ -143,7 +143,7 @@
     <message>
         <location filename="../details.cpp" line="36"/>
         <source>Process %1 ( %2 ) - details</source>
-        <translation>Процесс %1 ( %2 ) - егжей-тегжейі</translation>
+        <translation>%1 (%2) процесінің мәліметтері</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="45"/>
@@ -181,7 +181,7 @@
     <message>
         <location filename="../details.cpp" line="579"/>
         <source>Variable name</source>
-        <translation>Айнымалы аты</translation>
+        <translation>Айнымалы атауы</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="580"/>
@@ -199,7 +199,7 @@
     <message>
         <location filename="../fieldsel.cpp" line="34"/>
         <source>Select Custom Fields </source>
-        <translation>Пайдаланушы өрістерін таңдау </translation>
+        <translation>Пайдаланушылық өрістерді таңдау </translation>
     </message>
     <message>
         <location filename="../fieldsel.cpp" line="75"/>
@@ -232,12 +232,12 @@
     <message>
         <location filename="../details.cpp" line="499"/>
         <source>Name</source>
-        <translation>Аты</translation>
+        <translation>Атауы</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="499"/>
         <source>File name (if available)</source>
-        <translation>Файл аты (қолжетімді болса)</translation>
+        <translation>Файл атауы (қолжетімді болса)</translation>
     </message>
 </context>
 <context>
@@ -245,7 +245,7 @@
     <message>
         <location filename="../infobar.cpp" line="802"/>
         <source>I/O Summary:</source>
-        <translation>Енгізу/шығару жиынтығы:</translation>
+        <translation>Енгізу/шығару қорытындысы:</translation>
     </message>
     <message>
         <location filename="../infobar.cpp" line="836"/>
@@ -258,12 +258,12 @@
     <message>
         <location filename="../dialogs.cpp" line="43"/>
         <source>Change Update Period</source>
-        <translation>Жаңарту кезеңін өзгерту</translation>
+        <translation>Жаңарту аралығын өзгерту</translation>
     </message>
     <message>
         <location filename="../dialogs.cpp" line="49"/>
         <source>New Update Period</source>
-        <translation>Жаңа жаңарту кезеңі</translation>
+        <translation>Жаңа жаңарту аралығы</translation>
     </message>
     <message>
         <location filename="../dialogs.cpp" line="85"/>
@@ -278,7 +278,7 @@
     <message>
         <location filename="../dialogs.cpp" line="121"/>
         <source>No UPDATE</source>
-        <translation>ЖАҢАРТУ жоқ</translation>
+        <translation>Жаңартылмайды</translation>
     </message>
     <message>
         <location filename="../dialogs.cpp" line="139"/>
@@ -291,12 +291,12 @@
     <message>
         <location filename="../details.cpp" line="392"/>
         <source>Address Range</source>
-        <translation>Адрес ауқымы</translation>
+        <translation>Мекенжай ауқымы</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="392"/>
         <source>Mapped addresses (hex) )</source>
-        <translation>Сәйкестелген адрестер (hex)</translation>
+        <translation>Бейнеленген жад мекенжайлары (он алтылық)</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="393"/>
@@ -306,7 +306,7 @@
     <message>
         <location filename="../details.cpp" line="393"/>
         <source>Kbytes mapped (dec)</source>
-        <translation>Сәйкестелген Кбайттар (dec)</translation>
+        <translation>Бейнеленген жад көлемі (КБ, ондық)</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="394"/>
@@ -326,7 +326,7 @@
     <message>
         <location filename="../details.cpp" line="395"/>
         <source>File offset at start of mapping (hex)</source>
-        <translation>Сәйкестеу басындағы файл ығысуы (hex)</translation>
+        <translation>Жадқа бейнелеу басталатын файл ығысуы (он алтылық)</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="396"/>
@@ -336,7 +336,7 @@
     <message>
         <location filename="../details.cpp" line="396"/>
         <source>Major,Minor device numbers (dec)</source>
-        <translation>Major,Minor құрылғы нөмірлері (dec)</translation>
+        <translation>Құрылғының негізгі және қосымша нөмірлері (ондық)</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="397"/>
@@ -346,7 +346,7 @@
     <message>
         <location filename="../details.cpp" line="397"/>
         <source>Inode number (dec)</source>
-        <translation>Inode нөмірі (dec)</translation>
+        <translation>Inode нөмірі (ондық)</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="398"/>
@@ -397,17 +397,17 @@
     <message>
         <location filename="../prefs.cpp" line="191"/>
         <source>%CPU divided by</source>
-        <translation>%CPU бөлінген</translation>
+        <translation>%CPU есептеудегі бөлгіш</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="198"/>
         <source>Total cpu: %1</source>
-        <translation>Жалпы cpu: %1</translation>
+        <translation>Барлық процессор саны: %1</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="199"/>
         <source>Single cpu: 1</source>
-        <translation>Бір cpu: 1</translation>
+        <translation>Бір процессор: 1</translation>
     </message>
     <message>
         <location filename="../prefs.cpp" line="205"/>
@@ -435,7 +435,7 @@
     <message>
         <location filename="../proc.cpp" line="2615"/>
         <source>Process ID</source>
-        <translation>Процесс ID</translation>
+        <translation>Процесс идентификаторы</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2617"/>
@@ -445,7 +445,7 @@
     <message>
         <location filename="../proc.cpp" line="2617"/>
         <source>Task group ID ( parent of threads )</source>
-        <translation>Тапсырмалар тобының ID (ағындардың ата-анасы)</translation>
+        <translation>Тапсырмалар тобының идентификаторы (ағындардың аталық процесі)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2619"/>
@@ -455,7 +455,7 @@
     <message>
         <location filename="../proc.cpp" line="2619"/>
         <source>Parent process ID</source>
-        <translation>Ата-аналық процесс ID</translation>
+        <translation>Аталық процесс идентификаторы</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2621"/>
@@ -465,7 +465,7 @@
     <message>
         <location filename="../proc.cpp" line="2621"/>
         <source>Process group ID</source>
-        <translation>Процесс тобының ID</translation>
+        <translation>Процесс тобының идентификаторы</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2623"/>
@@ -475,7 +475,7 @@
     <message>
         <location filename="../proc.cpp" line="2623"/>
         <source>Session ID</source>
-        <translation>Сессия ID</translation>
+        <translation>Сеанс идентификаторы</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2625"/>
@@ -495,7 +495,7 @@
     <message>
         <location filename="../proc.cpp" line="2627"/>
         <source>Process group ID of tty owner</source>
-        <translation>tty иесінің процесс тобының ID</translation>
+        <translation>tty иесінің процесс тобының идентификаторы</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2629"/>
@@ -515,7 +515,7 @@
     <message>
         <location filename="../proc.cpp" line="2631"/>
         <source>Group name (*=sgid other)</source>
-        <translation>Топ аты (*=sgid басқа)</translation>
+        <translation>Топ атауы (*=sgid басқа топ)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2633"/>
@@ -525,7 +525,7 @@
     <message>
         <location filename="../proc.cpp" line="2633"/>
         <source>Real user ID</source>
-        <translation>Нақты пайдаланушы ID</translation>
+        <translation>Пайдаланушының нақты идентификаторы</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2635"/>
@@ -535,7 +535,7 @@
     <message>
         <location filename="../proc.cpp" line="2635"/>
         <source>Effective user ID</source>
-        <translation>Тиімді пайдаланушы ID</translation>
+        <translation>Пайдаланушының тиімді идентификаторы</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2637"/>
@@ -615,7 +615,7 @@
     <message>
         <location filename="../proc.cpp" line="2651"/>
         <source>Scheduling favour (higher -&gt; less cpu time)</source>
-        <translation>Жоспарлау басымдығы (жоғары -&gt; аз CPU уақыты)</translation>
+        <translation>Жоспарлау басымдығы (мәні жоғары → процессор уақыты аз)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2653"/>
@@ -625,7 +625,7 @@
     <message>
         <location filename="../proc.cpp" line="2653"/>
         <source>Number of tasks(threads) in task group</source>
-        <translation>Тапсырмалар тобындағы тапсырмалар (ағындар) саны</translation>
+        <translation>Тапсырмалар тобындағы тапсырма (ағын) саны</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2655"/>
@@ -655,7 +655,7 @@
     <message>
         <location filename="../proc.cpp" line="2659"/>
         <source>Time slice in milliseconds</source>
-        <translation>Миллисекундтағы уақыт үлесі</translation>
+        <translation>Миллисекундпен берілген уақыт кванты</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2661"/>
@@ -675,7 +675,7 @@
     <message>
         <location filename="../proc.cpp" line="2663"/>
         <source>Affinity CPU mask (0 -&gt; API not supported)</source>
-        <translation>CPU-ға таңу маскасы (0 -&gt; API-ге қолдау көрсетілмейді)</translation>
+        <translation>Процессорларға бекіту маскасы (0 → API қолдауы жоқ)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2665"/>
@@ -685,7 +685,7 @@
     <message>
         <location filename="../proc.cpp" line="2665"/>
         <source>Number of major faults (disk access)</source>
-        <translation>Негізгі қателер саны (дискіге қол жеткізу)</translation>
+        <translation>Дискіге жүгінуді қажет еткен беттік қателер саны</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2667"/>
@@ -695,7 +695,7 @@
     <message>
         <location filename="../proc.cpp" line="2667"/>
         <source>Number of minor faults (no disk access)</source>
-        <translation>Кішігірім қателер саны (дискіге қол жеткізу жоқ)</translation>
+        <translation>Дискіге жүгінуді қажет етпеген беттік қателер саны</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2670"/>
@@ -715,7 +715,7 @@
     <message>
         <location filename="../proc.cpp" line="2672"/>
         <source>Resident set size</source>
-        <translation>Резиденттік жиын өлшемі</translation>
+        <translation>Резиденттік жиынның өлшемі</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2674"/>
@@ -735,7 +735,7 @@
     <message>
         <location filename="../proc.cpp" line="2676"/>
         <source>Text(code) resident set size</source>
-        <translation>Мәтіндік (кодтық) резиденттік жиын өлшемі</translation>
+        <translation>Бағдарлама кодының резиденттік жиынының өлшемі</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2678"/>
@@ -745,7 +745,7 @@
     <message>
         <location filename="../proc.cpp" line="2678"/>
         <source>Data resident set size(malloc+global variable)</source>
-        <translation>Мәліметтердің резиденттік жиын өлшемі (malloc+глобалды айнымалы)</translation>
+        <translation>Деректердің резиденттік жиынының өлшемі (malloc+глобалды айнымалы)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2680"/>
@@ -775,7 +775,7 @@
     <message>
         <location filename="../proc.cpp" line="2684"/>
         <source>Kbytes on swap device</source>
-        <translation>Своп құрылғысындағы кбайттар</translation>
+        <translation>Своп құрылғысында пайдаланылған көлем (КБ)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2686"/>
@@ -785,7 +785,7 @@
     <message>
         <location filename="../proc.cpp" line="2686"/>
         <source>io read (file)</source>
-        <translation>io оқу (файл)</translation>
+        <translation>енгізу/шығару: оқу (файл)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2688"/>
@@ -795,7 +795,7 @@
     <message>
         <location filename="../proc.cpp" line="2688"/>
         <source>io write (file)</source>
-        <translation>io жазу (файл)</translation>
+        <translation>енгізу/шығару: жазу (файл)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2690"/>
@@ -805,7 +805,7 @@
     <message>
         <location filename="../proc.cpp" line="2690"/>
         <source>Number of dirty (non-written) pages</source>
-        <translation>&quot;Лас&quot; (жазылмаған) беттер саны</translation>
+        <translation>«Лас» (дискіге жазылмаған) беттер саны</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2692"/>
@@ -825,7 +825,7 @@
     <message>
         <location filename="../proc.cpp" line="2694"/>
         <source>Process flags (hex)</source>
-        <translation>Процесс жалаушалары (hex)</translation>
+        <translation>Процесс жалаушалары (он алтылық)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2696"/>
@@ -835,7 +835,7 @@
     <message>
         <location filename="../proc.cpp" line="2696"/>
         <source>Kernel function where process is sleeping</source>
-        <translation>Процесс ұйықтап жатқан ядро функциясы</translation>
+        <translation>Процесс күтіп тұрған ядро функциясы</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2698"/>
@@ -845,7 +845,7 @@
     <message>
         <location filename="../proc.cpp" line="2698"/>
         <source>Weighted percentage of CPU (30 s average)</source>
-        <translation>CPU-дың өлшенген пайызы (30 с орташа мәні)</translation>
+        <translation>Процессор жүктемесінің салмақталған пайызы (соңғы 30 с орташа мәні)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2700"/>
@@ -855,7 +855,7 @@
     <message>
         <location filename="../proc.cpp" line="2700"/>
         <source>Percentage of CPU used since last update</source>
-        <translation>Соңғы жаңартудан кейінгі пайдаланылған CPU пайызы</translation>
+        <translation>Соңғы жаңартудан бері пайдаланылған процессор уақытының пайызы</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2702"/>
@@ -885,7 +885,7 @@
     <message>
         <location filename="../proc.cpp" line="2706"/>
         <source>Total CPU time used since start</source>
-        <translation>Іске қосылғаннан бергі жалпы CPU уақыты</translation>
+        <translation>Іске қосылғаннан бергі жалпы процессор уақыты</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2708"/>
@@ -895,7 +895,7 @@
     <message>
         <location filename="../proc.cpp" line="2708"/>
         <source>CPU the process is executing on (SMP system)</source>
-        <translation>Процесс орындалып жатқан CPU (SMP жүйесі)</translation>
+        <translation>Процесс орындалып жатқан процессор (SMP жүйесінде)</translation>
     </message>
     <message>
         <location filename="../proc.cpp" line="2710"/>
@@ -1018,12 +1018,12 @@
     <message>
         <location filename="../infobar.cpp" line="599"/>
         <source>Average CPU load each 1, 5 ,15 minutes</source>
-        <translation>Әр 1, 5, 15 минуттағы орташа CPU жүктемесі</translation>
+        <translation>Соңғы 1, 5 және 15 минуттағы процессордың орташа жүктемесі</translation>
     </message>
     <message>
         <location filename="../infobar.cpp" line="744"/>
         <source>CPU Usage Summary:</source>
-        <translation>CPU пайдалану жиынтығы:</translation>
+        <translation>Процессор жүктемесінің қорытындысы:</translation>
     </message>
 </context>
 <context>
@@ -1036,7 +1036,7 @@
     <message>
         <location filename="../qps.cpp" line="170"/>
         <source>Remove Field</source>
-        <translation>Өрісті өшіру</translation>
+        <translation>Өрісті алып тастау</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="171"/>
@@ -1046,7 +1046,7 @@
     <message>
         <location filename="../qps.cpp" line="174"/>
         <source>Session</source>
-        <translation>Сессия</translation>
+        <translation>Сеанс</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="178"/>
@@ -1071,7 +1071,7 @@
     <message>
         <location filename="../qps.cpp" line="186"/>
         <source>Custom Fields</source>
-        <translation>Таңдамалы өрістер</translation>
+        <translation>Пайдаланушылық өрістер</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="188"/>
@@ -1081,7 +1081,7 @@
     <message>
         <location filename="../qps.cpp" line="190"/>
         <source>Jobs Fields </source>
-        <translation>Тапсырмалар өрістері </translation>
+        <translation>Тапсырма өрістері </translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="192"/>
@@ -1096,7 +1096,7 @@
     <message>
         <location filename="../qps.cpp" line="212"/>
         <source>Select Custom Fields...</source>
-        <translation>Таңдамалы өрістерді таңдау...</translation>
+        <translation>Пайдаланушылық өрістерді таңдау...</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="221"/>
@@ -1106,7 +1106,7 @@
     <message>
         <location filename="../qps.cpp" line="222"/>
         <source>Update Period...</source>
-        <translation>Жаңарту кезеңі...</translation>
+        <translation>Жаңарту аралығы...</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="231"/>
@@ -1116,7 +1116,7 @@
     <message>
         <location filename="../qps.cpp" line="240"/>
         <source>Preferences...</source>
-        <translation>Қалаулар...</translation>
+        <translation>Баптаулар...</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="246"/>
@@ -1127,7 +1127,7 @@
         <location filename="../qps.cpp" line="247"/>
         <location filename="../qps.cpp" line="1671"/>
         <source>About</source>
-        <translation>Туралы</translation>
+        <translation>Бағдарлама туралы</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="328"/>
@@ -1147,7 +1147,7 @@
     <message>
         <location filename="../qps.cpp" line="382"/>
         <source>Renice...</source>
-        <translation>Басымдылықты өзгерту...</translation>
+        <translation>Nice мәнін өзгерту...</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="383"/>
@@ -1157,17 +1157,17 @@
     <message>
         <location filename="../qps.cpp" line="385"/>
         <source>Terminate</source>
-        <translation>Аяқтау</translation>
+        <translation>Жұмысын аяқтау</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="386"/>
         <source>Hangup</source>
-        <translation>Үзу</translation>
+        <translation>Байланысты үзу</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="387"/>
         <source>Kill</source>
-        <translation>Жою</translation>
+        <translation>Мәжбүрлеп аяқтау</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="388"/>
@@ -1207,7 +1207,7 @@
     <message>
         <location filename="../qps.cpp" line="402"/>
         <source>SIGILL (illegal instruction)</source>
-        <translation>SIGILL (рұқсат етілмеген команда)</translation>
+        <translation>SIGILL (жарамсыз нұсқау)</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="404"/>
@@ -1217,12 +1217,12 @@
     <message>
         <location filename="../qps.cpp" line="406"/>
         <source>SIGFPE (floating point exception)</source>
-        <translation>SIGFPE (жылжымалы нүкте ерекшелігі)</translation>
+        <translation>SIGFPE (жылжымалы үтірлі амал қатесі)</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="408"/>
         <source>SIGSEGV (segmentation violation)</source>
-        <translation>SIGSEGV (сегментацияны бұзу)</translation>
+        <translation>SIGSEGV (жад сегментіне рұқсатсыз қатынау)</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="410"/>
@@ -1287,7 +1287,7 @@
     <message>
         <location filename="../qps.cpp" line="689"/>
         <source>Include Child Times</source>
-        <translation>Туынды уақыттарды қосу</translation>
+        <translation>Туынды процестердің уақытын есепке алу</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="280"/>
@@ -1307,42 +1307,42 @@
     <message>
         <location filename="../qps.cpp" line="1135"/>
         <source>You do not have permission to renice the selected processes. Only the process owner and the super-user are allowed to do that.</source>
-        <translation>Таңдалған процестердің басымдылығын өзгертуге рұқсатыңыз жоқ. Оны тек процесс иесі мен супер-пайдаланушы ғана жасай алады.</translation>
+        <translation>Таңдалған процестердің nice мәнін өзгертуге рұқсатыңыз жоқ. Оны тек процесс иесі немесе суперпайдаланушы өзгерте алады.</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1166"/>
         <source>You do not have permission to renice process %1 (%2).Only the process owner and the super-user are allowed to do that.</source>
-        <translation>%1 (%2) процесінің басымдылығын өзгертуге рұқсатыңыз жоқ.Оны тек процесс иесі мен супер-пайдаланушы ғана жасай алады.</translation>
+        <translation>«%1» (%2) процесінің nice мәнін өзгертуге рұқсатыңыз жоқ. Оны тек процесс иесі немесе суперпайдаланушы өзгерте алады.</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1173"/>
         <source>Only the super-user may lower the nice value of a process.</source>
-        <translation>Тек супер-пайдаланушы ғана процестің nice мәнін төмендете алады.</translation>
+        <translation>Процестің nice мәнін тек суперпайдаланушы төмендете алады.</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1194"/>
         <source>Only the super-user may change the scheduling policy and static priority.</source>
-        <translation>Тек супер-пайдаланушы ғана жоспарлау саясаты мен статикалық басымдылықты өзгерте алады.</translation>
+        <translation>Жоспарлау саясаты мен статикалық басымдықты тек суперпайдаланушы өзгерте алады.</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1228"/>
         <source>You do not have permission to change the scheduling and/or priority of process %1 (%2). Only the super-user may do that.</source>
-        <translation>%1 (%2) процесінің жоспарлауын және/немесе басымдылығын өзгертуге рұқсатыңыз жоқ. Оны тек супер-пайдаланушы ғана жасай алады.</translation>
+        <translation>«%1» (%2) процесінің жоспарлау саясатын немесе басымдығын өзгертуге рұқсатыңыз жоқ. Оларды тек суперпайдаланушы өзгерте алады.</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1289"/>
         <source>Do you really want to terminate the selected process(es)?</source>
-        <translation>Таңдалған процестерді аяқтауды шынымен қалайсыз ба?</translation>
+        <translation>Таңдалған процестердің жұмысын аяқтау керек пе?</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1291"/>
         <source>Do you really want to hang up the selected process(es)?</source>
-        <translation>Таңдалған процестермен байланысты үзуді шынымен қалайсыз ба?</translation>
+        <translation>Таңдалған процестермен байланысты үзу керек пе?</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1293"/>
         <source>Do you really want to kill the selected process(es)?</source>
-        <translation>Таңдалған процестерді жоюды шынымен қалайсыз ба?</translation>
+        <translation>Таңдалған процестерді мәжбүрлеп аяқтау керек пе?</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1302"/>
@@ -1352,7 +1352,7 @@
     <message>
         <location filename="../qps.cpp" line="1323"/>
         <source>You do not have permission to send a signal to process %1 (%2). Only the super-user and the owner of the process may send signals to it.</source>
-        <translation>%1 (%2) процесіне сигнал жіберуге рұқсатыңыз жоқ. Сигналдарды тек супер-пайдаланушы мен процесс иесі жібере алады.</translation>
+        <translation>«%1» (%2) процесіне сигнал жіберуге рұқсатыңыз жоқ. Оған сигналды тек суперпайдаланушы немесе процесс иесі жібере алады.</translation>
     </message>
     <message>
         <location filename="../qps.cpp" line="1687"/>
@@ -1410,17 +1410,17 @@
     <message>
         <location filename="../dialogs.cpp" line="346"/>
         <source>Priority (1-99):</source>
-        <translation>Басымдылық (1-99):</translation>
+        <translation>Басымдық (1-99):</translation>
     </message>
     <message>
         <location filename="../dialogs.cpp" line="379"/>
         <source>Invalid Input</source>
-        <translation>Қате енгізу</translation>
+        <translation>Жарамсыз мән</translation>
     </message>
     <message>
         <location filename="../dialogs.cpp" line="380"/>
         <source>The priority must be in the range 1..99</source>
-        <translation>Басымдылық 1..99 ауқымында болуы керек</translation>
+        <translation>Басымдық 1..99 ауқымында болуы керек</translation>
     </message>
 </context>
 <context>
@@ -1441,7 +1441,7 @@
     <message>
         <location filename="../dialogs.cpp" line="179"/>
         <source>Renice Process</source>
-        <translation>Процесс басымдылығын өзгерту</translation>
+        <translation>Процестің nice мәнін өзгерту</translation>
     </message>
     <message>
         <location filename="../dialogs.cpp" line="185"/>
@@ -1474,12 +1474,12 @@
     <message>
         <location filename="../details.cpp" line="148"/>
         <source>Proto</source>
-        <translation>Протокол</translation>
+        <translation>Хаттама</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="148"/>
         <source>Protocol (TCP or UDP)</source>
-        <translation>Протокол (TCP немесе UDP)</translation>
+        <translation>Хаттама (TCP немесе UDP)</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="149"/>
@@ -1504,12 +1504,12 @@
     <message>
         <location filename="../details.cpp" line="151"/>
         <source>Local Addr</source>
-        <translation>Жергілікті адрес</translation>
+        <translation>Жергілікті мекенжай</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="151"/>
         <source>Local IP address</source>
-        <translation>Жергілікті IP адресі</translation>
+        <translation>Жергілікті IP мекенжайы</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="152"/>
@@ -1525,12 +1525,12 @@
     <message>
         <location filename="../details.cpp" line="153"/>
         <source>Remote Addr</source>
-        <translation>Қашықтағы адрес</translation>
+        <translation>Қашықтағы мекенжай</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="153"/>
         <source>Remote IP address</source>
-        <translation>Қашықтағы IP адресі</translation>
+        <translation>Қашықтағы IP мекенжайы</translation>
     </message>
     <message>
         <location filename="../details.cpp" line="154"/>
@@ -1545,7 +1545,7 @@
     <message>
         <location filename="../details.cpp" line="155"/>
         <source>Connection state</source>
-        <translation>Байланыс күйі</translation>
+        <translation>Қосылым күйі</translation>
     </message>
 </context>
 <context>
@@ -1562,8 +1562,8 @@
         <location filename="../misc.cpp" line="343"/>
         <source> This is unstable Alpha feature
  You maybe see a SEGFAULT...</source>
-        <translation> Бұл тұрақсыз Альфа мүмкіндігі
- SEGFAULT қатесін көруіңіз мүмкін...</translation>
+        <translation> Бұл альфа-нұсқадағы тұрақсыз мүмкіндік
+ SEGFAULT қатесі шығуы мүмкін...</translation>
     </message>
 </context>
 <context>
